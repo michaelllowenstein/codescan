@@ -1,0 +1,14 @@
+#!/usr/bin/env -S uv run --script
+
+import argparse
+import os
+import sys
+import fnmatch
+from pathlib import Path
+
+BINARY_EXTENSIONS = {
+  ".png", ".jpg", ".jpeg", ".gif", ".ico", ".pdf",
+  ".zip", ".tar", ".gz", ".exe", ".dll", ".dylib"
+}
+
+
